@@ -1,0 +1,1 @@
+# cindy-patikasari_algoritma-genetika-kamus-jeneponto
